@@ -3,7 +3,7 @@ class DialogTool < Formula
   homepage "https://github.com/hlship/dialog-tool"
   url "https://github.com/hlship/dialog-tool/releases/download/2.0-beta-13/dialog-tool-2.0-beta-13.zip"
   version "2.0-beta-13"
-  sha256 "e61b81f6fd49de5dee967a13dab9586a7f700ce3c1c685b3ebb0718758e5030e"
+  sha256 "8d550db260e66927169f158e362761f34cb484d9cfee5fe24f5403ae097b49a7"
   version_scheme 1 # Because version was borked in some prior releases due to -alpha-
 
   depends_on "dialog-if/brew/aamachine"
