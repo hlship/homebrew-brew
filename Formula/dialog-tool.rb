@@ -1,9 +1,9 @@
 class DialogTool < Formula
   desc "Assist building projects for the Dialog programming language"
   homepage "https://github.com/hlship/dialog-tool"
-  url "https://github.com/hlship/dialog-tool/releases/download/2.0-beta-16/dialog-tool-2.0-beta-16.zip"
-  version "2.0-beta-16"
-  sha256 "689f99a4a2ee81b303941ddd4a5caec989b2485a9989cdb1fbfef4903e810a03"
+  url "https://github.com/hlship/dialog-tool/releases/download/2.0-beta-17/dialog-tool-2.0-beta-17.zip"
+  version "2.0-beta-17"
+  sha256 "e0ab4af3e2b41aad3e0faa088ec801bbe785f037fafa0601d9480681489ea789"
   version_scheme 1 # Because version was borked in some prior releases due to -alpha-
 
   depends_on "dialog-if/brew/aamachine"
@@ -13,7 +13,7 @@ class DialogTool < Formula
   depends_on "java"
 
   def install
-      bin.install "dialog-tool-2.0-beta-16.jar"
+      bin.install "dialog-tool-2.0-beta-17.jar"
       bin.install "dgt"
       chmod 0755, bin/"dgt"
 
